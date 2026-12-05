@@ -66,8 +66,8 @@ author: "Mobin Karam"
 Given a post stored with `date: "2026-09-19"`:
 
 ```text
-/en/2026/09/19/first-post-of-my-website
-/fa/1405/06/28/اولین-پست-وبسایت-مبین
+/en/blog/2026/09/19/first-post-of-my-website
+/fa/blog/1405/06/28/اولین-پست-وبسایت-مبین
 ```
 
 The Shamsi date is derived by the website. Do not maintain a second date field manually.
