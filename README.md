@@ -35,6 +35,7 @@ Every MDX post should start with:
 title: "Post title"
 description: "Short SEO and card description"
 date: "2026-09-19"
+publishedAt: "2026-09-19T12:00:00+03:30"
 slug: "stable-post-slug"
 translationKey: "stable-shared-key"
 tags: ["tag-one", "tag-two"]
@@ -49,6 +50,7 @@ author: "Mobin Karam"
 ### Rules
 
 - `date` is always stored as Gregorian ISO `YYYY-MM-DD`.
+- `publishedAt` records the publication time as ISO 8601 with a timezone offset. Use the actual publication time; the date part must match `date`. Posts without it remain supported and sort after timed posts from the same day.
 - English public URLs use the Gregorian date.
 - Persian public URLs convert the same date to the Persian (Shamsi) calendar.
 - Use an English slug for English posts.
